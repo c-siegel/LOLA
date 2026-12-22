@@ -20,7 +20,7 @@ dependencies = [
     # Pre-1.0: the vec0 virtual-table syntax used in app/store.py (partition keys, "k = ?") may
     # still change in a minor release.
     "sqlite-vec>=0.1.9,<0.2",
-    "pypdf>=6,<7",
+    "pypdf>=7,<8",
     # DOCX is read directly with lxml (app/parsing/docx.py) instead of python-docx, so the XML
     # parser settings that block XXE and entity expansion are set in this repo, not a library.
     "lxml>=5",
